@@ -1,0 +1,50 @@
+[
+  { "question": "What is the capital of France?", "options": ["Berlin", "London", "Paris", "Madrid"], "answer": 2, "difficulty": "easy" },
+
+
+  { "question": "Which planet is known as the Red Planet?", "options": ["Earth", "Mars", "Jupiter", "Saturn"], "answer": 1, "difficulty": "easy" },
+
+  { "question": "What is 2 + 2?", "options": ["3", "4", "5", "6"], "answer": 1, "difficulty": "easy" },
+
+
+  { "question": "What is the square root of 64?", "options": ["6", "7", "8", "9"], "answer": 2, "difficulty": "easy" },
+
+
+  { "question": "Which element has the chemical symbol 'O'?", "options": ["Gold", "Oxygen", "Osmium", "Iron"], "answer": 1, "difficulty": "easy" },
+
+
+  { "question": "What is the chemical formula for water?", "options": ["CO2", "H2O", "O2", "NaCl"], "answer": 1, "difficulty": "easy" },
+  { "question": "Which gas do plants absorb from the atmosphere?", "options": ["Oxygen", "Carbon Dioxide", "Nitrogen", "Hydrogen"], "answer": 1, "difficulty": "easy" },
+
+  { "question": "Who wrote 'Hamlet'?", "options": ["Charles Dickens", "William Shakespeare", "Mark Twain", "Jane Austen"], "answer": 1, "difficulty": "medium" },
+
+
+  { "question": "What is the largest ocean?", "options": ["Atlantic", "Indian", "Arctic", "Pacific"], "answer": 3, "difficulty": "medium" },
+  { "question": "What year did World War II end?", "options": ["1942", "1945", "1939", "1950"], "answer": 1, "difficulty": "medium" },
+
+
+  { "question": "Who painted the Mona Lisa?", "options": ["Vincent Van Gogh", "Leonardo da Vinci", "Pablo Picasso", "Claude Monet"], "answer": 1, "difficulty": "medium" },
+  { "question": "Which country won the FIFA World Cup in 2018?", "options": ["Germany", "Brazil", "France", "Argentina"], "answer": 2, "difficulty": "medium" },
+
+
+  { "question": "What is the capital city of Australia?", "options": ["Sydney", "Melbourne", "Canberra", "Perth"], "answer": 2, "difficulty": "medium" },
+
+
+  { "question": "What is the boiling point of water?", "options": ["90°C", "100°C", "80°C", "120°C"], "answer": 1, "difficulty": "medium" },
+
+  { "question": "What is the derivative of x^2?", "options": ["2x", "x", "x^2", "2"], "answer": 0, "difficulty": "hard" },
+  { "question": "Who developed the theory of relativity?", "options": ["Isaac Newton", "Albert Einstein", "Nikola Tesla", "Galileo Galilei"], "answer": 1, "difficulty": "hard" },
+
+
+  { "question": "What is the value of pi to two decimal places?", "options": ["3.14", "3.15", "3.13", "3.12"], "answer": 0, "difficulty": "hard" },
+
+
+  { "question": "Which scientist discovered penicillin?", "options": ["Marie Curie", "Alexander Fleming", "Louis Pasteur", "Isaac Newton"], "answer": 1, "difficulty": "hard" },
+
+  
+  { "question": "What is the speed of light in vacuum?", "options": ["300,000 km/s", "150,000 km/s", "450,000 km/s", "600,000 km/s"], "answer": 0, "difficulty": "hard" },
+
+
+  { "question": "Which planet has the most moons?", "options": ["Earth", "Jupiter", "Saturn", "Mars"], "answer": 2, "difficulty": "hard" },
+  { "question": "What is the chemical symbol for gold?", "options": ["Au", "Ag", "Gd", "Go"], "answer": 0, "difficulty": "hard" }
+]
